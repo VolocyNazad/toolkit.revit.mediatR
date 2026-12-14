@@ -107,7 +107,7 @@ depending on the year — the switching and generation of define constants (`IS2
 
 ## Development documentation
 
-- [Development policy](docs/policies/development.md)
+- [Repository policy index](docs/policies/README.md)
 - [Repository guide and technology stack](docs/repository.md)
 
 ## Contributing
