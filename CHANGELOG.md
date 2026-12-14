@@ -6,6 +6,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.0.11] - 2026-12-15
+
 ### Fixed
 
 - Match the MediatR handler and behaviour cancellation-token contracts, configure awaits explicitly, and use structured `LoggerMessage` logging with arguments evaluated only when trace is enabled.
