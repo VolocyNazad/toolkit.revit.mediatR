@@ -6,6 +6,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Changed
+
+- Require `VolocyNazad.Revit.Context` and `VolocyNazad.Revit.Events` `$(MajorRevitVersion).0.13` (were `$(MajorRevitVersion).0.12`).
+
 ## [0.0.12] - 2026-12-26
 
 ### Changed
