@@ -1,1 +1,0 @@
-Updated `Microsoft.Extensions.DependencyInjection.Abstractions`, `Microsoft.Extensions.Logging.Abstractions` and the test `Microsoft.Extensions.DependencyInjection` and `Microsoft.Extensions.Logging` packages to version 11.0.1.
