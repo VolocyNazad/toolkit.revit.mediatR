@@ -6,6 +6,11 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Changed
+
+- Require `VolocyNazad.Revit.Context` and `VolocyNazad.Revit.Events` `$(MajorRevitVersion).0.12` (were `$(MajorRevitVersion).0.11`).
+- Updated `Microsoft.Extensions.DependencyInjection.Abstractions`, `Microsoft.Extensions.Logging.Abstractions` and the test `Microsoft.Extensions.DependencyInjection` and `Microsoft.Extensions.Logging` packages to version 11.0.1.
+
 ## [0.0.11] - 2026-12-15
 
 ### Fixed
